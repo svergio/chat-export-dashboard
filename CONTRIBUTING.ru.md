@@ -2,9 +2,13 @@
 
 [English](CONTRIBUTING.md) | [Русский](CONTRIBUTING.ru.md)
 
+Вход для агента: [AGENTS.md](./AGENTS.md) (ветки, i18n-гейты, как делать фичи).
+
 React + Vite дашборд для [chat-export-server](https://github.com/svergio/chat-export-server). Сборка встраивается в сервер как `chat-export-server/dashboard/public/`.
 
-Без `Co-authored-by`. Фичи — в `main`; тяжёлые тесты — сначала на `test`, если так требует CI.
+**Ветки:** `feature/` / `fix/` от `test`; чтобы протестить — ветка с тестами **от фичи/фикса**, затем tests → feature → `test`. **`main` только на релизе**. См. [AGENTS.md](./AGENTS.md).
+
+**Co-authored-by:** можно для AI-агента (только Chat Export). Фейковых человеческих соавторов не писать.
 
 См. [SECURITY.md](./SECURITY.md) и [CONTRIBUTING extension (RU)](https://github.com/svergio/chat-export-extension/blob/main/CONTRIBUTING.ru.md).
 

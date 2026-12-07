@@ -2,9 +2,13 @@
 
 [English](CONTRIBUTING.md) | [Русский](CONTRIBUTING.ru.md)
 
+Agent entrypoint: [AGENTS.md](./AGENTS.md) (branch policy, i18n gates, feature workflow).
+
 React + Vite dashboard for [chat-export-server](https://github.com/svergio/chat-export-server). Static build output is embedded under the server at `chat-export-server/dashboard/public/`.
 
-Do not add `Co-authored-by` trailers to commits. Open feature PRs against `main`; land heavier test changes on branch `test` first when CI policy requires it.
+**Branching:** `feature/<name>` / `fix/<name>` from long-lived `test`; to validate, open a **tests** branch from that feature/fix, then merge tests → feature → `test`. **`main` is release-only** (`test` → `main` + tag). See [AGENTS.md](./AGENTS.md).
+
+**Co-authored-by:** allowed for the AI agent that did the work (Chat Export only). No fake human co-authors.
 
 Related: [SECURITY.md](./SECURITY.md) and extension [CONTRIBUTING.md](https://github.com/svergio/chat-export-extension/blob/main/CONTRIBUTING.md) (cross-repo i18n tables).
 
